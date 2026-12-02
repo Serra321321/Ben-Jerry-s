@@ -1,31 +1,37 @@
-/**************/
-/* CSS REMEDY */
-/**************/
+
 *, *::after, *::before {
   box-sizing:border-box;  
 }
-
-
-
-
-
 
 /*********************/
 /* CUSTOM PROPERTIES */
 /*********************/
 :root {
-	/* startje */
 	--color-text:#111;
 	--color-background:#eee;
 }
 
+/* fonts */
 
+@font-face {
+    font-family: "Chunk-Rethunk";
+    src: url("../fonts/chunk-rethunk.woff2") format("woff2");
+}
 
+@font-face {
+    font-family: "Proxima-Nova";
+    src: url("../fonts/proxima-nova.woff2") format("woff2");
+}
 
+/* Algemene tekst */
 
-/****************/
-/* JOUW STYLING */
-/****************/
+body {
+    font-family: "Proxima-Nova", sans-serif;
+}
+
+h1, h2, h3 {
+    font-family: "Chunk-Rethunk", serif;
+}
 
 /* Algemene styling */
 
